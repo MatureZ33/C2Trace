@@ -1,6 +1,6 @@
 # Third-party sources and notices
 
-This export does not relicense third-party material or assert ownership of upstream attack-emulation plans, figures, frameworks or LaTeX components.
+This export does not relicense third-party material or assert ownership of upstream attack-emulation plans or frameworks.
 
 ## Public case sources
 
@@ -21,10 +21,6 @@ Locally authored adapters and case mappings are included. Complete third-party r
 * Suricata (external alert source): https://github.com/OISF/suricata
 
 These packages/services are dependencies or upstream resources, not components authored by C2Trace. Installations retain their upstream licenses.
-
-## Manuscript and graphics
-
-The supplied `sn-jnl.cls`, `sn-basic.bst`, `cuted.sty` and `paper/third_party/` files preserve the template/distribution notices available in the manuscript package. Consult the notices embedded in those files for their terms. Third-party visual elements in the supplied architecture figure retain their original ownership.
 
 ## Project license
 

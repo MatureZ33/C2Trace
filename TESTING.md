@@ -19,4 +19,4 @@ python scripts/recompute_direct_adapter.py
 python -m pytest -q
 ```
 
-No new model inference, VM deployment or live response experiment was performed during release verification. The manuscript source and its referenced graphics were checked for file availability; LaTeX compilation was not part of this verification.
+No new model inference, VM deployment or live response experiment was performed during release verification.

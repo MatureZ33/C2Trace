@@ -6,28 +6,28 @@
   },
   {
     "path": ".gitignore",
-    "bytes": 631,
-    "sha256": "8b08d48e0f15bc702a55ca69313b567c1c31f22cb3ca7026a3a336413ad95707"
+    "bytes": 555,
+    "sha256": "bfd1623dcfd227cdb3c0314c3fcc62ea0ce51391af3ff985a21c346b4137ec50"
   },
   {
     "path": "README.md",
-    "bytes": 5997,
-    "sha256": "eedb88ac3cd379ca2051f52da1cc9256ecacbf5c9a82c963d5882276612f9d5f"
+    "bytes": 5899,
+    "sha256": "c5a995387e147e6b7d50129476cfe2c0452c712abfd0f7c3599bd43e205e419d"
   },
   {
     "path": "README.zh-CN.md",
-    "bytes": 1976,
-    "sha256": "145f34b6846fccdcb9241a523e22c255a554abcdabf0a58913f966a19bba083e"
+    "bytes": 1906,
+    "sha256": "5b807ccde931744773363f9c4a789caef97e8263a92272b6727986b88b1fba21"
   },
   {
     "path": "TESTING.md",
-    "bytes": 1490,
-    "sha256": "d4cd8e163ffef9bf70468a8de4383781287c909a514b731fba3fa00a98729be9"
+    "bytes": 1372,
+    "sha256": "732d5d29a36af5a31a1e63c213c83dd98ac61b1cd624425aef2f4f8b5c39f26f"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
-    "bytes": 2100,
-    "sha256": "a3c600d43c612f2ee6085f338e07a5c788b0b3ce33a28f8bb04537dbdeeb6170"
+    "bytes": 1720,
+    "sha256": "8916471b3603b36b85a0821fda36098177b883cddfa5dffc335444cd8de5f22d"
   },
   {
     "path": "archives/ablation.zip.part001",
@@ -1033,96 +1033,6 @@
     "path": "kb/tools/windows_tool_catalog.md",
     "bytes": 1247,
     "sha256": "cca1dddf3fbf078ea28959c97f7c0c364a2419d2e2c964f8280cb7d2ed71c57a"
-  },
-  {
-    "path": "paper/cuted.sty",
-    "bytes": 32452,
-    "sha256": "afb346ec64f923bc7f8298c0d8bc9d0855705e7f970b1c693712a9b99108d205"
-  },
-  {
-    "path": "paper/figures/figure01_motivation.pdf",
-    "bytes": 222571,
-    "sha256": "1216e3cc3ef6c3e25ad838a833e96e9ce8778da389da7bc9625dcc1faa6800d5"
-  },
-  {
-    "path": "paper/figures/figure02_architecture.pdf",
-    "bytes": 128426,
-    "sha256": "39245d28e4e37bdf958fffde44e1f7254a6d9166ce92e977d10bbf3a62790560"
-  },
-  {
-    "path": "paper/figures/figure03_response_protocol.pdf",
-    "bytes": 162726,
-    "sha256": "2087882a9055a244cf6613a7fca83d3ad5acb950a54302141c828b9fea50a7ad"
-  },
-  {
-    "path": "paper/figures/figure07_ablation_heatmap.pdf",
-    "bytes": 72993,
-    "sha256": "3614873835ea2ede43924e3cbcded9086213c9a1dfd910eae4913e8edfad5cd5"
-  },
-  {
-    "path": "paper/figures/figure08_provenance.pdf",
-    "bytes": 47575,
-    "sha256": "5bff3d7d34ebf412d46d3fc52cbf4cdb410bbc02897cbc608768e51321e1cf8b"
-  },
-  {
-    "path": "paper/figures/rq2_comparison.pdf",
-    "bytes": 51851,
-    "sha256": "90db74af9d9c839c78fdf3a410ca9e7953e146eb8ff793116956c58dfb9b9709"
-  },
-  {
-    "path": "paper/references.bib",
-    "bytes": 15198,
-    "sha256": "7766447312743e0a4a503d18df4c7c01bf7bab7449ab89d8246dcb476416bd10"
-  },
-  {
-    "path": "paper/sn-basic.bst",
-    "bytes": 35515,
-    "sha256": "4b368414cc5593169907933b417aacfdb0ce905866a39bdf55d21aad65e9d46c"
-  },
-  {
-    "path": "paper/sn-jnl.cls",
-    "bytes": 55857,
-    "sha256": "afdd709e43a76c1452c8696429d428b1c35a9339de050c7ca8a9b6f32c180556"
-  },
-  {
-    "path": "paper/third_party/README.md",
-    "bytes": 4062,
-    "sha256": "20ca93c774b72199454b8d5e9d61cf407daf20e8b02bf20ebd7e80ee6f5ca045"
-  },
-  {
-    "path": "paper/third_party/cuted.dtx",
-    "bytes": 39000,
-    "sha256": "4e46ab4b294b0fb0e7d0ef555511ffecd2b924b28eabd13d085f64935304811a"
-  },
-  {
-    "path": "paper/third_party/floatpag.dtx",
-    "bytes": 9246,
-    "sha256": "39fc4784b3da38bdf3963b5648122aca503b153b61e87fdc19fc133108197d14"
-  },
-  {
-    "path": "paper/third_party/flushend.dtx",
-    "bytes": 36689,
-    "sha256": "c532e6713cc02ee20134a6ee40a5416c0fe4b47ccfe040e19d155023c3d37d5d"
-  },
-  {
-    "path": "paper/third_party/stabular.dtx",
-    "bytes": 8988,
-    "sha256": "663b0055a27cbb8060127247107686c61f11b5a8140ea793ddd940d59ac392a9"
-  },
-  {
-    "path": "paper/third_party/stfloats.dtx",
-    "bytes": 29224,
-    "sha256": "c5b859fe666e362d84c1f11835d5bfd2253a9a5786e71f24edaff925bc6998ee"
-  },
-  {
-    "path": "paper/third_party/sttools.dtx",
-    "bytes": 5755,
-    "sha256": "d4907e7408fbe79a9b6e85c0b9a523a13d67cfbe29b2d6ccf3b191ed9ef61873"
-  },
-  {
-    "path": "paper/third_party/sttools.ins",
-    "bytes": 1972,
-    "sha256": "c4835ffee0fc7f280975de8cafb007bf730135d9bf84a922166a786d86dbe104"
   },
   {
     "path": "prompts/planner_dependency_repair.md",

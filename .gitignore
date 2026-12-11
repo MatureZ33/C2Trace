@@ -18,12 +18,7 @@ data/llm_direct/
 variants/A*/
 variants/rq3_core/
 variants/rq3_payload/
-paper/*.aux
-paper/*.log
-paper/*.out
-paper/*.bbl
-paper/*.blg
-paper/*.synctex.gz
+/paper/
 
 # Reconstructed from archive parts by extract_artifacts.py.
 /SOURCE_MANIFEST.json

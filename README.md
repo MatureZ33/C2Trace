@@ -16,7 +16,6 @@ C2Trace investigates Windows hosts from network alerts, uses domain-guided plann
 | `data/protocol/ablation/` | RQ3 configuration mapping and reference results |
 | `scripts/recompute_results.py` | Offline aggregation of recorded scores and resource measurements |
 | `scripts/recompute_direct_adapter.py` | Offline Direct LLM output-adapter verification |
-| `paper/` | Bibliography, figures and LaTeX support files |
 | `tests/` | Offline application, authorization, scoring and transport tests |
 
 ## Reproduce the results offline
@@ -87,8 +86,8 @@ Scores measure agreement with the scenario references. Action matches, trial com
 
 Credentials and personal profile roots are redacted in exported records. Numeric results, trial identifiers and scoring objects are retained. After extraction, `SOURCE_MANIFEST.json` records source/export checksums. `RELEASE_MANIFEST.json` and `archives/manifest.json` verify the distributed files.
 
-## Manuscript and attribution
+## Attribution
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party attribution and template notices. No new project-wide license is granted by this update.
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party attribution. No new project-wide license is granted by this update.
 
 [中文说明](README.zh-CN.md)
