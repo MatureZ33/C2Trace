@@ -27,4 +27,4 @@ python scripts/rescore_rq3.py
 
 主程序在 `src/c2trace/`，入口为 `run_case.py`。通用领域知识和提示位于 `kb/` 与 `prompts/`。解压后，`variants/rq3_core/` 提供完整系统、A1和A3的源代码，`variants/rq3_payload/` 提供A2的源代码。通过 `python scripts/run_ablation.py --variant A1 --help` 查看论文编号入口。
 
-`paper/` 包含本地提供的论文源文件及其引用图片。运行和安装说明见英文 [README](README.md)，验证结果见 [TESTING.md](TESTING.md)。
+`paper/` 包含参考文献、插图及 LaTeX 支持文件。运行和安装说明见英文 [README](README.md)，验证结果见 [TESTING.md](TESTING.md)。

@@ -11,13 +11,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 6101,
-    "sha256": "0a9639b40717b697c0c98d4e311165cd2f3159c8035daa9b5a6981c1560c51ce"
+    "bytes": 5997,
+    "sha256": "eedb88ac3cd379ca2051f52da1cc9256ecacbf5c9a82c963d5882276612f9d5f"
   },
   {
     "path": "README.zh-CN.md",
-    "bytes": 1981,
-    "sha256": "1211edbe7be7fb8d913a1297f7ac1348b34c7c37a973fc7c3d9c786446c18bf3"
+    "bytes": 1976,
+    "sha256": "145f34b6846fccdcb9241a523e22c255a554abcdabf0a58913f966a19bba083e"
   },
   {
     "path": "TESTING.md",
@@ -1068,11 +1068,6 @@
     "path": "paper/figures/rq2_comparison.pdf",
     "bytes": 51851,
     "sha256": "90db74af9d9c839c78fdf3a410ca9e7953e146eb8ff793116956c58dfb9b9709"
-  },
-  {
-    "path": "paper/main.tex",
-    "bytes": 93959,
-    "sha256": "02557681118cc72c6a3a00b21597a4dd1e4e85f1278d89e0ab0ec6b1f49a8070"
   },
   {
     "path": "paper/references.bib",
